@@ -15,6 +15,8 @@
 
 <samp>
 
+  <b>Highlighted projects</b>
+
   <a href="https://github.com/teplostanski/undevice">undevice</a> · <i>npm package</i> · <a href="https://undevice.hacks.run/">docs</a>
   <br>
   <b>Unified Device Detector</b>
@@ -38,6 +40,8 @@
   <p>
     Cryptographically secure random strings and IDs through a simple API.
   </p>
+
+  <a href="https://teplostanski.me/projects">all ></a>
 
 </samp>
 
